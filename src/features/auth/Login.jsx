@@ -9,11 +9,20 @@ const Login = () => {
 
   const handleSubmit=()=>{
     if(email=="admin@gmail.com" && password=="admin123")
+    
       {
+          localStorage.setItem("name", "abhyudaya")
+           localStorage.setItem("role","admin")
+            localStorage.setItem("username",email)
+           localStorage.setItem("password",password)
       navigate("/adminlayout")
     }
     else if(email=="student@gmail.com" && password=="student123")
+     
       {
+         localStorage.setItem("role","student")
+          localStorage.setItem("username",email)
+           localStorage.setItem("password",password)
       navigate("/userlayout")
     }
     else{
